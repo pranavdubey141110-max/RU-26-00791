@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10172a">
+    <title>Annual Tech Fest 2026 - Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="hero">
+            <div class="hero-content">
+                <p class="eyebrow"><span class="live-dot"></span> College annual festival</p>
+                <h1>Ideas become<br><span>innovation.</span></h1>
+                <p class="hero-description">
+                    One day. Big ideas. Join a community of creators and problem-solvers
+                    for a celebration of technology.
+                </p>
+                <div class="event-details" aria-label="Event highlights">
+                    <span><span class="detail-icon" aria-hidden="true">⌁</span> A full day of tech</span>
+                    <span><span class="detail-icon" aria-hidden="true">✦</span> Three competitions</span>
+                </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-core"><span>&lt;/&gt;</span></div>
+                <span class="art-spark spark-one">✦</span>
+                <span class="art-spark spark-two">+</span>
+                <span class="art-spark spark-three">·</span>
+                <div class="year-badge">2026</div>
+            </div>
+        </header>
+
+        <section class="registration-section" aria-labelledby="registration-title">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">Your next big thing starts here</p>
+                    <h2 id="registration-title">Reserve your spot</h2>
+                </div>
+                <p class="required-note"><span aria-hidden="true">*</span> Required fields</p>
+            </div>
+
+            <form action="#" method="post">
+                <fieldset class="form-section">
+                    <legend><span class="step-number">01</span> Participant details</legend>
+                    <div class="field-grid">
+                        <div class="field">
+                            <label for="name">Full name <span aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Alex Morgan" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email address <span aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@college.edu" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number" aria-describedby="phone-hint" required>
+                            <small id="phone-hint">Enter your 10-digit mobile number.</small>
+                        </div>
+                        <div class="field">
+                            <label for="dob">Date of birth <span aria-hidden="true">*</span></label>
+                            <input type="date" id="dob" name="dob" autocomplete="bday" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend><span class="step-number">02</span> Choose your competition</legend>
+                    <p class="field-description">Pick the event you’re most excited to take on.</p>
+                    <div class="category-options">
+                        <label class="category-option" for="coding">
+                            <input type="radio" id="coding" name="category" value="coding" required>
+                            <span class="option-icon" aria-hidden="true">&lt;/&gt;</span>
+                            <span class="option-copy"><strong>Coding</strong><small>Build a solution</small></span>
+                            <span class="radio-mark" aria-hidden="true"></span>
+                        </label>
+                        <label class="category-option" for="robotics">
+                            <input type="radio" id="robotics" name="category" value="robotics">
+                            <span class="option-icon" aria-hidden="true">⌘</span>
+                            <span class="option-copy"><strong>Robotics</strong><small>Make it move</small></span>
+                            <span class="radio-mark" aria-hidden="true"></span>
+                        </label>
+                        <label class="category-option" for="design">
+                            <input type="radio" id="design" name="category" value="design">
+                            <span class="option-icon" aria-hidden="true">◈</span>
+                            <span class="option-copy"><strong>UI/UX Design</strong><small>Design what’s next</small></span>
+                            <span class="radio-mark" aria-hidden="true"></span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section confirmation-section">
+                    <legend><span class="step-number">03</span> One last thing</legend>
+                    <label class="terms-option" for="terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <span>I accept the event terms and conditions.</span>
+                    </label>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button class="submit-button" type="submit">Submit registration <span aria-hidden="true">→</span></button>
+                    <button class="reset-button" type="reset">Reset form</button>
+                </div>
+                <p class="form-footnote">We’ll use your details to coordinate your festival registration.</p>
+            </form>
+        </section>
+
+        <footer class="page-footer">
+            <span>Annual Tech Fest <strong>2026</strong></span>
+            <span>Think it. Build it. Share it.</span>
+        </footer>
+    </main>
+</body>
+</html>

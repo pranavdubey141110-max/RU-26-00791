@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111a2e">
+    <meta name="description" content="Portfolio of Pranav Dubey, an aspiring web developer and computer science student.">
+    <title>Portfolio | Pranav Dubey</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-shell" id="home">
+        <header class="site-header">
+            <a class="brand" href="#home" aria-label="Pranav Dubey portfolio home">
+                <span class="brand-mark" aria-hidden="true">P</span>
+                <span id="brand-name">Pranav Dubey</span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="header-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+        </header>
+
+        <main>
+            <p class="load-status" id="load-status" role="status" aria-live="polite" hidden></p>
+            <section class="hero" aria-labelledby="hero-title" aria-busy="true">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot"></span><span id="hero-role">Aspiring web developer</span></p>
+                    <h1 id="hero-title">Hello, I’m<br><span class="hero-name" id="hero-name">Pranav Dubey</span><span class="accent-period">.</span></h1>
+                    <p class="hero-summary" id="hero-summary">Building clean, responsive and user-friendly web experiences.</p>
+                    <div class="hero-actions">
+                        <a class="primary-button" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+                        <a class="secondary-link" href="#about">Explore my profile <span aria-hidden="true">↓</span></a>
+                    </div>
+                    <div class="hero-meta" aria-label="Areas of interest">
+                        <span>WEB DEVELOPMENT</span>
+                        <span class="meta-separator" aria-hidden="true"></span>
+                        <span>AI &amp; ML</span>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="art-glow"></div>
+                    <div class="orbit orbit-outer"></div>
+                    <div class="orbit orbit-inner"></div>
+                    <div class="art-monogram">PD</div>
+                    <div class="art-caption">
+                        <span>CURIOUS BY NATURE</span>
+                        <span>BUILDING STEP BY STEP</span>
+                    </div>
+                    <span class="art-spark spark-a">✦</span>
+                    <span class="art-spark spark-b">+</span>
+                </div>
+                <div class="hero-index"><span>01</span> / PORTFOLIO</div>
+            </section>
+
+            <section class="content-section about-section" id="about" aria-labelledby="about-title">
+                <div class="section-heading">
+                    <p class="section-index">01 / ABOUT</p>
+                    <h2 id="about-title">A little about me<span>.</span></h2>
+                </div>
+                <div class="about-content">
+                    <p class="about-copy" id="about-copy"></p>
+                    <div class="interests-block">
+                        <h3>Outside the code</h3>
+                        <div class="interest-list" id="interest-list"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section education-section" id="education" aria-labelledby="education-title">
+                <div class="section-heading">
+                    <p class="section-index">02 / EDUCATION</p>
+                    <h2 id="education-title">Learning in progress<span>.</span></h2>
+                </div>
+                <div class="education-list" id="education-list"></div>
+            </section>
+
+            <section class="content-section skills-section" id="skills" aria-labelledby="skills-title">
+                <div class="section-heading">
+                    <p class="section-index">03 / SKILLS</p>
+                    <h2 id="skills-title">Tools I work with<span>.</span></h2>
+                </div>
+                <div class="skills-grid" id="skills-grid"></div>
+            </section>
+
+            <section class="contact-section" id="contact" aria-labelledby="contact-title">
+                <div>
+                    <p class="section-index">04 / CONTACT</p>
+                    <h2 id="contact-title">Let’s make something<br>meaningful<span>.</span></h2>
+                    <p class="contact-copy">I’m always open to opportunities to contribute, learn, and grow.</p>
+                </div>
+                <a class="contact-link" id="contact-email" href="mailto:pranav.dubey@rungta.org">
+                    <span class="contact-link-label">SAY HELLO</span>
+                    <span class="contact-email">pranav.dubey@rungta.org</span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <a class="footer-brand" href="#home">PD<span>.</span></a>
+            <span>Designed with curiosity and care.</span>
+            <a class="back-to-top" href="#home">Back to top ↑</a>
+        </footer>
+    </div>
+</body>
+</html>

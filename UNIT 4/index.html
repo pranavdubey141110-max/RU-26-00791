@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#141b2d">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Calc home">
+                <span class="brand-icon" aria-hidden="true">⌗</span>
+                <span>calc<span class="brand-light">.studio</span></span>
+            </a>
+            <span class="topbar-note">A LITTLE CLARITY, BY THE NUMBERS</span>
+        </header>
+
+        <section class="calculator-wrap" aria-labelledby="page-title">
+            <div class="intro">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> Everyday math, made easy</p>
+                <h1 id="page-title">Simple calculator<span>.</span></h1>
+                <p class="intro-copy">A clean space to work through your numbers.</p>
+            </div>
+
+            <section class="calculator" aria-label="Calculator">
+                <div class="calculator-heading">
+                    <div>
+                        <span class="calculator-label">QUICK CALC</span>
+                        <p>Enter your values</p>
+                    </div>
+                    <span class="calculator-mark" aria-hidden="true">01</span>
+                </div>
+
+                <form id="calculator-form" novalidate>
+                    <div class="number-fields">
+                        <div class="field">
+                            <label for="num1">First number</label>
+                            <input type="number" id="num1" name="num1" step="any" inputmode="decimal" placeholder="e.g. 24" autocomplete="off">
+                        </div>
+                        <span class="field-divider" aria-hidden="true">+</span>
+                        <div class="field">
+                            <label for="num2">Second number</label>
+                            <input type="number" id="num2" name="num2" step="any" inputmode="decimal" placeholder="e.g. 6" autocomplete="off">
+                        </div>
+                    </div>
+
+                    <fieldset class="operations">
+                        <legend>Choose an operation</legend>
+                        <div class="operation-grid">
+                            <button class="operation-button" type="submit" name="operation" value="add" aria-label="Add">
+                                <span class="operation-symbol" aria-hidden="true">+</span>
+                                <span>Add</span>
+                            </button>
+                            <button class="operation-button" type="submit" name="operation" value="subtract" aria-label="Subtract">
+                                <span class="operation-symbol" aria-hidden="true">−</span>
+                                <span>Subtract</span>
+                            </button>
+                            <button class="operation-button" type="submit" name="operation" value="multiply" aria-label="Multiply">
+                                <span class="operation-symbol" aria-hidden="true">×</span>
+                                <span>Multiply</span>
+                            </button>
+                            <button class="operation-button" type="submit" name="operation" value="divide" aria-label="Divide">
+                                <span class="operation-symbol" aria-hidden="true">÷</span>
+                                <span>Divide</span>
+                            </button>
+                        </div>
+                    </fieldset>
+                </form>
+
+                <section class="result-panel" aria-labelledby="result-label">
+                    <div class="result-copy">
+                        <span class="result-label" id="result-label">RESULT</span>
+                        <output id="result" for="num1 num2">—</output>
+                        <p id="calculator-status" role="status" aria-live="polite">Enter two numbers and choose an operation.</p>
+                    </div>
+                    <button class="clear-button" id="clearBtn" type="button">Clear</button>
+                </section>
+            </section>
+
+            <p class="keyboard-hint"><span aria-hidden="true">↵</span> Tip: Press Enter to calculate.</p>
+        </section>
+
+        <footer class="footer">
+            <span>CALCULATE WITH CONFIDENCE</span>
+            <span>Simple, focused, useful.</span>
+        </footer>
+    </main>
+</body>
+</html>

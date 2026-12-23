@@ -1,0 +1,52 @@
+{
+  "name": "Pranav Dubey",
+  "role": "Aspiring web developer",
+  "tagline": "Building clean, responsive and user-friendly web experiences.",
+  "about": "I am an aspiring web developer focused on clean HTML, CSS, and JavaScript. I enjoy creating responsive, user-friendly web applications and learning new technologies. I am currently pursuing a B.Tech in Computer Science Engineering, with a keen interest in AI and machine learning. I am looking for opportunities to contribute, grow as a developer, and keep improving my problem-solving skills.",
+  "interests": [
+    "Anime",
+    "Travel",
+    "Exploring technology"
+  ],
+  "education": [
+    {
+      "program": "B.Tech in Computer Science Engineering",
+      "status": "Ongoing"
+    },
+    {
+      "program": "Higher Secondary",
+      "status": "12th Grade"
+    },
+    {
+      "program": "Secondary School",
+      "status": "10th Grade"
+    }
+  ],
+  "skillGroups": [
+    {
+      "name": "Programming & problem solving",
+      "skills": [
+        "Python",
+        "Data Structures & Algorithms"
+      ]
+    },
+    {
+      "name": "Web development",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "name": "Productivity",
+      "skills": [
+        "MS PowerPoint",
+        "MS Word",
+        "MS Excel"
+      ]
+    }
+  ],
+  "email": "pranav.dubey@rungta.org"
+}
